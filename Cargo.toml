@@ -1,0 +1,18 @@
+[package]
+name = "ara127"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 127 Oratória Essencial — falar em público com estrutura e confiança: roteiro por blocos, tempo estimado e treino cronometrado, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara127"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara127"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
