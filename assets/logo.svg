@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 127 — microfone rosa em anel de cronômetro sobre fundo vinho">
+  <rect width="192" height="192" rx="26" fill="#1a050d"/>
+  <circle cx="96" cy="92" r="64" fill="none" stroke="#ffffff22" stroke-width="10"/>
+  <path d="M 96 28 A 64 64 0 1 1 40 124" fill="none" stroke="#f43f5e" stroke-width="10" stroke-linecap="round"/>
+  <rect x="82" y="48" width="28" height="52" rx="14" fill="#fb7185"/>
+  <g stroke="#1a050d" stroke-width="4" stroke-linecap="round">
+    <line x1="88" y1="64" x2="104" y2="64"/>
+    <line x1="88" y1="76" x2="104" y2="76"/>
+    <line x1="88" y1="88" x2="104" y2="88"/>
+  </g>
+  <path d="M 70 92 A 26 26 0 0 0 122 92" fill="none" stroke="#ffe4e6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="96" y1="118" x2="96" y2="140" stroke="#ffe4e6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="76" y1="142" x2="116" y2="142" stroke="#ffe4e6" stroke-width="6" stroke-linecap="round"/>
+</svg>
